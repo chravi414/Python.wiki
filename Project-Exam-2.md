@@ -1,7 +1,7 @@
-# Project-Exam 1
+# Project-Exam 2
 ## INTRODUCTION
 
-_Group work on Project based Exam-1 with the below team_
+_Group work on Project based Exam-2 with the below team_
 
 **Pranathi Nalluri-32**
 
@@ -33,15 +33,30 @@ Steps Followed:
 
 We imported the required libraries,the dataset and performed the data processing like converting the text to lower case, removing the punctuation and also performed the Lemmatization on the data to get the root form of the words based on the context.
 
+![1](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%201/Screenshot%20(343).png)
+
+![1](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%201/Screenshot%20(344).png)
+
+![1](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%201/Screenshot%20(345).png)
+
+![1](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%201/Screenshot%20(346).png)
+
+
 ## 2. Tokenization & Padding of Data:
 
 Once the data is formatted, we applied the tokenization on the data to convert the text to vector form and also applied the padding in order to have all the sequences of equal length.
 
+![1](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%201/Screenshot%20(347).png)
+
 And also we converted the Target class dataset into categorical values using the to_categorical util library.
+
+![1](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%201/Screenshot%20(348).png)
 
 ## 3. Model Implementation:
 
 Once we got all the data formatted and tokenized, we implemented a Sequential Model with Convolutional 1D Layer with the configuration of Number of filters as 8 with each filter of size 3.
+
+![1](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%201/Screenshot%20(349).png)
 
 We also added the Pooling layer in order to reduce the dimensions of the input text.
 
@@ -49,24 +64,41 @@ Once the convolution and pooling layers are added, we added the flatten layer an
 
 Later we complied and trained the model using the Data that we formatted in previous steps.
 
+
+![1](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%201/Screenshot%20(350).png)
+
 ## 4. Accuracy & Loss:
 
 **With the CNN, we got a validation accuracy of 89.19% and a validation loss of 0.69.**
+
+![1](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%201/Screenshot%20(351).png)
 
 ## CNN with Embedding Layer:
 
 Later we added an Embedding layer to the model to check the performance of the model, for this we considered an embedding dimension of 100 and a vocabulary size of 20000.
 
+![1](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%201/Screenshot%20(352).png)
+
+![1](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%201/Screenshot%20(353).png)
+
 **The accuracy with Embedding layer is 65.31% and the loss is 1.09.**
 
 After applying the embedding layer the validation accuracy got decreased and validation loss increased **indicating the model is overfitting on the **training data and is not trained in a generalized manner.
 
+![1](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%201/Screenshot%20(354).png)
 
 ## Steps to avoid Overfitting:
 
 As seen, the model is overfitting the data to avoid this we can add Drop out layers to the Model which is an easy and efficient way to avoid the problem of overfitting. **The dropout layer randomly drops some of the connections between layers which helps to prevent overfitting.**
 
+![1](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%201/Screenshot%20(355).png)
+
+![1](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%201/Screenshot%20(356).png)
+
+![1](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%201/Screenshot%20(357).png)
+
 After adding a Dropout layer we measured the loss & accuracy, **the loss decreased to 0.88** which indicates the model is trained in more generalized way.
+
 
 ## Task 2 : Text classification using LSTM 
 
