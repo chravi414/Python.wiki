@@ -277,8 +277,15 @@ The outputs of AutoEncoder are reshaped in order to provide them as the input to
 
 ![5](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/Screenshot%20(365).png)
 
-The CNN model is complied and trained the data, measured the Loss & Accuracy.We got the Accuracy of 
+The CNN model is complied and trained the data, measured the Loss & Accuracy.**We got the Accuracy of 48.53%.**
 
+![5](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/Screenshot%20(366).png)
+
+![5](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/Screenshot%20(367).png)
+
+![5](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/Screenshot%20(368).png)
+
+![5](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/Screenshot%20(369).png)
 
 ### PCA Implementation
 
