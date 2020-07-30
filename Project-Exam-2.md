@@ -106,6 +106,8 @@ After adding a Dropout layer we measured the loss & accuracy, **the loss decreas
 
 * Get the train and test data from fetch_20newsgroups dataset
 
+![2](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%202/1.jpeg)
+
 * Tokenize the sentences into 10000 words and Updating internal vocabulary based on a list of texts
 
 * Transforming each text in texts to a sequence of integers
@@ -114,15 +116,23 @@ After adding a Dropout layer we measured the loss & accuracy, **the loss decreas
 
 * Converting the data into Categorical data and check the shape of both the data
 
+![2](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%202/2.jpeg)
+
 * Split the data into test and train data
 
 * Create a LSTM model and check the summary of the model
+
+![2](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%202/3.jpeg)
 
 * Check if the Train and test data shape are compatible with the model
 
 If not Reshape the data using numpy and create the history object for the model using the validation data 
 
+![2](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%202/4.jpeg)
+
 After we train the model evaluate the model to get the loss and accuracy 
+
+![2](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%202/5.jpeg)
 
 ### Including Embedding layer in the design model
 
@@ -130,9 +140,15 @@ After we train the model evaluate the model to get the loss and accuracy
 
 * Create a model including the Embedded layer with embedding_length as 64 and check for the summary of the model
 
+![2](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%202/6.jpeg)
+
 * Train the model using the validation data with test and train data
 
+![2](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%202/7.jpeg)
+
 * After we train the model use the model to evaluate and get the loss and accuracy after adding the embedding layer
+
+![2](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%202/8.jpeg)
 
 
 Comparing we see raise in both loss and accuracy when added an embedding layer
@@ -143,26 +159,55 @@ Comparing we see raise in both loss and accuracy when added an embedding layer
 
 * Use the history object of the model to plot the loss curve after adding the embedding layer
 
+![2](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%202/9.jpeg)
+
 ## Task 3: Image classification using CNN
 
  The task is to implement image classification with CNN model for the given datasets.
 Firstly, we have imported the required libraries and following that datasets are imported. Then we have written a code to get the total number of images in the set and distributed them based on the class of the image. Then, we have plotted a graph to show the number of images in each class.
 
+![3](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%203/1.png)
+
+![3](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%203/2.png)
+
+![3](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%203/3.png)
 
 Then we have read the data in the sets and converted them into numpy arrays. Also shuffled the data.
 
+![3](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%203/4.png)
+
 Later, we have encoded the target class and converted them to categorical values. Then we split the data into train and test data. Then the model is created.
+
+![3](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%203/5.png)
+
+![3](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%203/6.png)
 
 Then, we compile the model and train it with giving epochs = 10.
 
+![3](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%203/7.png)
+
 Here, we have predicted the value using test set and converted them into labels. Following that accuracy has been calculated.
 
+![3](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%203/8.png)
+
 Here, the output has been visualized.
+
+![3](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%203/9.png)
+
+![3](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%203/10.png)
 
 
 ### Scaling the Data
 
 Afterwards, we have repeated the entire process after scaling the dataset.
+
+![3](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%203/11.png)
+
+![3](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%203/12.png)
+
+![3](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%203/13.png)
+
+![3](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%203/14.png)
 
 It is visible the after scaling the data the prediction and accuracy value have increased.
 
@@ -172,19 +217,33 @@ Use New York Times Comments and Headlinesto train a text generation language mod
 
 Step-1: we need to import the required libraries
 
+![4](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%204/1.png)
+
 Step-2: Load the dataset of Newyork_Headlines.
+
+![4](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%204/2.png)
 
 Step-3:The Dataset is Preprocessed,By performing Text cleaning which includes Removing of puntuations and Lower Casting all the words in the dataset.
 
+![4](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%204/3.png)
+
 Step-4:Next we need to tokenize the data, which can be used to obtain the tokens and their index.So that every text document in the dataset is converted into sequence of tokens.
+
+![4](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%204/4.png)
 
 Step-5:We need to pad the Sequence of Tokens such that all the sequences are in the same size.
 
+![4](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%204/5.png)
+
 Step-6:Create the Sequential Model and Layers are created and The model is trained with data
+
+![4](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%204/6.png)
+
+![4](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%204/7.png)
 
 Step-7:The Function generate_txt is used to predict the next word based on the input words.We have first tokenized the seed text, pad the sequences and pass it into the trained model to get predicted word.
 
-
+![4](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%204/8.png)
 
 ## Task 5: Image Classification using AutoEncoder
 
@@ -194,20 +253,70 @@ We implemented the AutoEncoder on the CIFAR 10 dataset and the output of the aut
 
 we loaded the CIfar 10 dataset and performed the scaling on the data and also converted the target classes to categorical values.
 
+![5](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/Screenshot%20(359).png)
+
+![5](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/Screenshot%20(360).png)
+
 ### Auto Encoder Implementation:
 
 We implemented the Auto Encoder with one hidden layer of encoding dimension 128 and a decoded layer.
 
+![5](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/Screenshot%20(361).png)
+
 We compiled and trained the model, finally we predicted the classes for few test images and plotted the input, reconstructed version of the images.
+
+![5](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/Screenshot%20(362).png)
+
+![5](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/Screenshot%20(363).png)
 
 ### CNN Model Implementation:
 
 The outputs of AutoEncoder are reshaped in order to provide them as the input to the CNN model.
 
+![5](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/Screenshot%20(364).png)
+
+![5](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/Screenshot%20(365).png)
+
 The CNN model is complied and trained the data, measured the Loss & Accuracy.We got the Accuracy of 
 
 
+### PCA Implementation
 
+Import the required libraries
 
+![](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/1.jpeg)
 
+* Load the train and test data from cifar10 and one hot encode the outputs
+
+* perform a transpose reshape from (3,32,32) to (32,32,3), normalize the data and them reshape them to fit the model
+
+![](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/2.jpeg)
+
+Instantiate PCA, apply PCA on the train data and Transform the data using PCA
+
+![](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/3.jpeg)
+
+create a model using CNN and compile the model
+
+![](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/4.jpeg)
+
+![](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/5.jpeg)
+
+Train the PCA transformed data using the model compiled and evaluate the model to get the loss and accuracy
+
+![](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/6.jpeg)
+
+Plot the loss and accuracy using Matplotlib
+
+![](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/7.jpeg)
+
+Save the model for further use and plot 8 reconstructed images that will be predicted
+
+![](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/8.jpeg)
+
+Using the model predict labels from CNN for images above and plot the images
+
+![](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/9.jpeg)
+
+![](https://github.com/chravi414/Python/blob/master/Project%20Exam%202/Documentation/Task%205/10.jpeg)
 
